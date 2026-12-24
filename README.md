@@ -2,7 +2,9 @@ Project Overview
 This project explores Parkinson's disease classification using biomedical voice measurements and supervised machine learning.
 
 Author: Nagendra Bahadur
-Dataset: Source: Kaggle Parkinson's Disease Dataset
+
+Dataset: Source: 
+Kaggle Parkinson's Disease Dataset
 Total recordings: 195
 Participants: 31
 Input features: 22
