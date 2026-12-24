@@ -4,7 +4,7 @@ This project explores Parkinson's disease classification using biomedical voice 
 
 Author: Nagendra Bahadur
 
-Dataset
+Dataset:
 
 Source: Kaggle Parkinson's Disease Dataset
 
@@ -16,7 +16,7 @@ Input features: 22
 
 Target variable: Status (0 = Healthy, 1 = Parkinson's disease)
 
-Methodology
+Methodology:
 
 Data collection and cleaning
 
@@ -46,43 +46,36 @@ Random Forest
 
 XGBoost
 
-Final Results
+Final Results:
 
 Logistic Regression was selected based on its highest cross-validation Macro F1 score.
 
 Evaluation Metric
 
-Result
+Result:
 
 Cross-validation accuracy
-
 75.45%
 
 Cross-validation Macro F1
-
 65.96%
 
 Test accuracy
-
 86.05%
 
 Precision
-
 83.78%
 
 Recall
-
 100%
 
 Positive-class F1-score
-
 91.18%
 
 ROC-AUC
-
 95.70%
 
-Top Three Predictive Features
+Top Three Predictive Features:
 
 PPE
 
@@ -90,17 +83,17 @@ MDVP:APQ
 
 spread1
 
-Technologies Used
+Technologies Used:
 
 Python, Pandas, NumPy, Matplotlib, Seaborn, Scikit-learn, XGBoost, Google Colab and GitHub.
 
-Research References
+Research References:
 
 Shokrpour et al. (2025)
 
 Rabie and Akhloufi (2025)
 
-Conclusion
+Conclusion:
 
 The results demonstrate the potential of machine learning for voice-based Parkinson's disease classification. However, the small and imbalanced dataset requires further independent validation.
 
